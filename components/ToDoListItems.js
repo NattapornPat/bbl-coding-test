@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Text, StyleSheet, View, Button, TouchableOpacity } from 'react-native';
 
 const ToDoListItems = ({ item, deleteItem, checkItem }) => {
@@ -6,7 +6,7 @@ const ToDoListItems = ({ item, deleteItem, checkItem }) => {
     <View style={styles.listItem}>
       <View style={styles.list}>
         <TouchableOpacity
-          style={[styles.checkbox, item.completed && styles.checkedBox]}
+          style={styles.checkbox}
           onPress={() => checkItem(item.id)}
         >
           {item.done && <Text >✅</Text>}
